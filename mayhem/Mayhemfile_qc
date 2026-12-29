@@ -1,0 +1,10 @@
+project: savantenvs/aff3ct
+target: qc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/qc/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_qc
+    libfuzzer: true
+    timeout: 10

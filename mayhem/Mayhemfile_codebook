@@ -1,0 +1,10 @@
+project: savantenvs/aff3ct
+target: codebook
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/codebook/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_codebook
+    libfuzzer: true
+    timeout: 10

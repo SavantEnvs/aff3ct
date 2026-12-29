@@ -1,0 +1,10 @@
+project: savantenvs/aff3ct
+target: pretransform-file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pretransform-file/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_pretransform_file
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,11 @@
+project: savantenvs/aff3ct
+target: aff3ct-git-notfound
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/aff3ct-git-notfound/testsuite
+
+cmds:
+  - cmd: /mayhem/aff3ct-GIT-NOTFOUND -C UNCODED -K 4 -m 1.0 -M 1.0 -F 1 -t 1 --src-type USER --src-path @@
+    timeout: 20
+    env:
+      DISABLE_SMOKETEST: '1'

@@ -1,0 +1,10 @@
+project: savantenvs/aff3ct
+target: interleaver-user
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/interleaver-user/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_interleaver_user
+    libfuzzer: true
+    timeout: 10

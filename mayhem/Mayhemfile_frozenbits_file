@@ -1,0 +1,10 @@
+project: savantenvs/aff3ct
+target: frozenbits-file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/frozenbits-file/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_frozenbits_file
+    libfuzzer: true
+    timeout: 10

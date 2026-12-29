@@ -1,0 +1,10 @@
+project: savantenvs/aff3ct
+target: esn0-to-sigma
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/esn0-to-sigma/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_esn0_to_sigma
+    libfuzzer: true
+    timeout: 10
